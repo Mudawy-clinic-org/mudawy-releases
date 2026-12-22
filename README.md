@@ -8,7 +8,7 @@
 This repository hosts the public Windows installers for Mudawy.
 It contains **release assets only** — no source code.
 
-📥 **[Download the latest release](https://github.com/Hakeem-clinic-org/mudawy-releases/releases/latest)**
+📥 **[Download the latest release](https://github.com/Mudawy-clinic-org/mudawy-releases/releases/latest)**
 
 ---
 
